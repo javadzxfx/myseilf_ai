@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Manus-Style Sandbox</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="topbar">
+    <div class="brand">🧠 Agent OS v1.0</div>
+    <div class="controls">
+      <input id="backendUrl" placeholder="لینک کولب (Colab URL) را اینجا بزن..." />
+      <button id="saveUrl">ذخیره</button>
+    </div>
+    <div class="taskRow">
+      <input id="taskInput" placeholder="مثال: سرچ کن چطور با پایتون بات تلگرام بسازم و کدشو بنویس" />
+      <button id="run">اجرا (Run)</button>
+      <button id="stop" style="color:#ff4444">توقف</button>
+    </div>
+  </div>
+
+  <div id="desktop">
+    </div>
+
+  <div id="status-bar">وضعیت: منتظر اتصال...</div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
